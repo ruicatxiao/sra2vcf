@@ -1,3 +1,4 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ![Image](https://github.com/user-attachments/assets/ef863606-31ec-4971-ba10-a29a4e3639a0)
 
 # sra2vcf: A Comprehensive Variant Discovery Pipeline
